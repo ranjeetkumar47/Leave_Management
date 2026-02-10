@@ -28,7 +28,7 @@ This repository contains a full-stack starter for a Leave on Average Pay (LAP) w
 
 ```bash
 cd backend/LeaveManagement.Api
-# Requires .NET SDK 8+
+# Requires .NET SDK 6+
 dotnet restore
 dotnet run
 ```
