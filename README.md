@@ -45,3 +45,8 @@ npm run dev
 
 - In this environment, external integrations are mocked with in-process implementations.
 - Replace `MockEntitlementClient` and `MockExternalPushClient` with real API clients.
+
+## Current frontend mode
+
+- API calls are mocked in `frontend/src/api/leaveApi.js` for local testing.
+- Default route (`/`) is a **Test Page** that validates leave data and prints results to browser console without calling backend APIs.
